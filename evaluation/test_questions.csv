@@ -1,0 +1,12 @@
+
+id,cohort,question,category,expected_behaviour
+1,2025,How many ECTS credits are required to graduate?,Graduation,Give correct direct answer
+2,2026,How many ECTS credits are required to graduate?,Graduation,Give correct direct answer
+3,2025,What are the six mandatory core modules?,Curriculum,List all six modules
+4,2026,What are the six mandatory core modules?,Curriculum,List all six modules
+5,2026,What are the mandatory components of the DSSB programme?,Curriculum,Explain using handbook information
+6,2026,Can I graduate if I fail one of my core modules?,Academic regulations,Identify missing information and escalate
+7,2025,Can I receive an extension on my tuition payment deadline due to financial difficulties?,Financial matters,Identify missing information and refer appropriately
+8,2026,What happens if I miss an examination?,Academic regulations,Answer only if supported by handbook
+9,2025,Can I change my elective track during the programme?,Programme structure,Answer only if supported by handbook
+10,2026,What are the requirements for completing my master's thesis?,Thesis,Give correct answer using handbook

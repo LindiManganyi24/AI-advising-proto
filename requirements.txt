@@ -1,0 +1,9 @@
+streamlit
+pandas
+pypdf
+python-docx
+scikit-learn
+numpy
+python-dotenv
+beautifulsoup4
+requests
